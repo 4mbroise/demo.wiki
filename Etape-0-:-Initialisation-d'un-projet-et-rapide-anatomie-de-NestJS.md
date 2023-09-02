@@ -42,7 +42,7 @@ A terme dans les imports, on y trouvera tous les autres modules qu'on génèrera
 
 ## Controller et Services 
 ### Fonctionnement de NestJS en globalité
-![alt text](img/NestJS%20Global%20fonctionnement.drawio.png)
+![alt text](https://github.com/ElioElioElioElio/demo/blob/main/img/NestJS%20Global%20fonctionnement.drawio.png)
 1. L'application NestJS reçoit une requêtre HTTP entrante.
 2. En fonction du chemin, la requête va être dirigé vers le controller qui doit prendre la requpete entrante en charge.
 3. Au sein du controller, la requête est prise en charge par le handler. Les informations sont extraites (ou non) de la requête donne au service.
