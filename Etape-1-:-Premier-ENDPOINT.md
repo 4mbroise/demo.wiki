@@ -1,7 +1,7 @@
 # Apprentissage par la pratique
 On va réaliser une API pour permettant de gérer les notes de promotions d'étudiants
 
-![alt text](img/app-demo.drawio.png)
+![alt text](https://github.com/ElioElioElioElio/demo/blob/main/img/app-demo.drawio.png)
 
 - Les différents cursus ont des responsables et des étudiants
 - Les Cursus ont des examens
@@ -97,7 +97,7 @@ export class AppModule {}
 # Première Entité
 On va d'abord se concentrer sur l'entité Student
 
-![](img/user.drawio.png)
+![](https://github.com/ElioElioElioElio/demo/blob/main/img/user.drawio.png)
 
 
 ## *Person* : Entité Abstraite 
